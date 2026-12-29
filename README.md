@@ -16,8 +16,9 @@ Makine öğrenmesi tabanlı SQL Injection tespit projesi. FastAPI arka ucu ve 4 
 ```bash
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-Bağımlılıkları yükleyin:
+```
+2. Bağımlılıkları yükleyin:
 pip install -r requirements.txt
-Arka uç servisini başlatın:
+3. Arka uç servisini başlatın:
 uvicorn backend.main:app --reload
-Tarayıcıdan frontend/index.html dosyasını açın (API adresi varsayılan olarak [http://127.0.0.1:8000](http://127.0.0.1:8000)).
+4. Tarayıcıdan frontend/index.html dosyasını açın (API adresi varsayılan olarak [http://127.0.0.1:8000](http://127.0.0.1:8000)).
